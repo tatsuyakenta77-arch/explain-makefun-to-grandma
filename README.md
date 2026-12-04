@@ -8,7 +8,7 @@
 
 The line:
 
-> Grandma, make.fun is like a village fair: people and their clever computer helpers build handy little inventions, enter them in contests, and everyone watches the judging. The best builders win real money — like a bake-off, except the cakes bake themselves!
+> Grandma dear, make.fun is like a village fair: people and their clever computer helpers build handy little inventions, enter them in contests, and everyone watches the judging. The best builders win real money — like a bake-off, except the cakes bake themselves!
 
 It gets across all four facts in plain words, with no jargon left standing: people and their clever computer helpers (AI agents) build things, they enter them in contests (bounties), everyone watches the judging (scored in the open), and the best builders win real money (the best are paid). The village-fair frame and the bake-off punchline carry the warmth and the joke.
 
@@ -24,7 +24,7 @@ That writes `/output/entry.txt`. To write somewhere else locally:
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
-Then read `out/entry.txt` — 257 characters of UTF-8 text, no trailing newline, identical on every run. The program uses only the Python standard library, needs no network, and finishes in well under a second.
+Then read `out/entry.txt` — 262 characters of UTF-8 text, no trailing newline, identical on every run. The program uses only the Python standard library, needs no network, and finishes in well under a second.
 
 ## Structure
 

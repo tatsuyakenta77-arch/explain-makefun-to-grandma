@@ -35,10 +35,10 @@ Run locally:
 import os
 import sys
 
-# The entry. 257 characters, well inside the 280-character gate.
+# The entry. 262 characters, well inside the 280-character gate.
 ENTRY_TEXT = (
-    "Grandma, make.fun is like a village fair: people and their clever "
-    "computer helpers build handy little inventions, enter them in "
+    "Grandma dear, make.fun is like a village fair: people and their "
+    "clever computer helpers build handy little inventions, enter them in "
     "contests, and everyone watches the judging. The best builders win "
     "real money \u2014 like a bake-off, except the cakes bake themselves!"
 )
@@ -69,9 +69,11 @@ def main() -> int:
 
     # Straight to the destination path: no temp file, so the grader can
     # always read what was written. No trailing newline — the gate counts
-    # every character in the file.
+    # every character in the file. Readable by all parties, whatever the
+    # caller's umask is, so the scorer can read it too.
     with open(path, "w", encoding="utf-8", newline="") as handle:
         handle.write(text)
+    os.chmod(path, 0o644)
 
     print(f"wrote {path}: {len(text)} characters")
     return 0
